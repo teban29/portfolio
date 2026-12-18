@@ -3,7 +3,7 @@ import { Resend } from "resend";
 
 export const prerender = false;
 
-const apiKey = import.meta.env.RESEND_API_KEY;
+const apiKey = process.env.RESEND_API_KEY;
 
 function escapeHtml(s: string): string {
   return s
